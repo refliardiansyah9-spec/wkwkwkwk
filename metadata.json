@@ -1,0 +1,5 @@
+{
+  "name": "PPSB Digital Dashboard",
+  "description": "Dashboard responsif untuk Panitia Penerimaan Santri Baru (PPSB) yang terhubung langsung dengan Google Sheets untuk manajemen data panitia, jadwal, dan operasional.",
+  "requestFramePermissions": []
+}
